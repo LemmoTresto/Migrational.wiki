@@ -10,7 +10,7 @@ Add this in your **\<repositories\>** block
 ```xml
 <repository>
     <id>lemmotresto</id>
-    <url>http://repo.lemmotresto.com</url>
+    <url>http://repo.lemmotresto.com/</url>
 </repository>
 ```
 
@@ -35,7 +35,7 @@ dependencies {
 
 repositories {
     maven {
-        url "https://repository-achartengine.forge.cloudbees.com/snapshot/"
+        url "http://repo.lemmotresto.com/"
     }
 }
 ```
